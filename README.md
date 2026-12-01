@@ -2,7 +2,7 @@
 
 Simulados de certificação grátis, com questões comentadas, domínios com peso e plano de estudo: https://strechtsimulados.com.br/
 
-Este repositório publica o site. São 88 certificações, com 88 guias de preparação em PDF e baralhos do Anki grátis (https://strechtsimulados.com.br/materiais-gratis/). Quem mantém e como conferimos: https://strechtsimulados.com.br/sobre/
+Este repositório publica o site. São 88 certificações, com 87 guias de preparação em PDF e baralhos do Anki grátis (https://strechtsimulados.com.br/materiais-gratis/). Quem mantém e como conferimos: https://strechtsimulados.com.br/sobre/
 
 ## Simulados
 
@@ -14,7 +14,6 @@ Este repositório publica o site. São 88 certificações, com 88 guias de prepa
 - [Simulado AWS Cloud Practitioner CLF-C02](https://strechtsimulados.com.br/simulado-clf-c02/)
 - [Simulado AWS CloudOps Engineer SOA-C03](https://strechtsimulados.com.br/simulado-soa-c03/)
 - [Simulado AWS Data Engineer DEA-C01](https://strechtsimulados.com.br/simulado-dea-c01/)
-- [Simulado AWS Developer Associate DVA-C02](https://strechtsimulados.com.br/simulado-dva-c02/)
 - [Simulado AWS DevOps Engineer Pro DOP-C02](https://strechtsimulados.com.br/simulado-dop-c02/)
 - [Simulado AWS Generative AI Developer AIP-C01](https://strechtsimulados.com.br/simulado-aip-c01/)
 - [Simulado AWS ML Engineer Associate MLA-C02](https://strechtsimulados.com.br/simulado-mla-c02/)
@@ -43,6 +42,7 @@ Este repositório publica o site. São 88 certificações, com 88 guias de prepa
 - [Simulado Corretor de Seguros SUSEP](https://strechtsimulados.com.br/simulado-corretor-de-seguros-susep/)
 - [Simulado CPA ANBIMA](https://strechtsimulados.com.br/simulado-cpa-anbima/)
 - [Simulado Databricks Data Engineer Associate](https://strechtsimulados.com.br/simulado-databricks-data-engineer-associate/)
+- [Simulado DVA-C03](https://strechtsimulados.com.br/simulado-dva-c03/)
 - [Simulado Exame de Suficiência CFC](https://strechtsimulados.com.br/simulado-exame-de-suficiencia-cfc/)
 - [Simulado EXIN AI Compliance](https://strechtsimulados.com.br/simulado-exin-ai-compliance/)
 - [Simulado EXIN AI Essentials](https://strechtsimulados.com.br/simulado-exin-ai-essentials/)
