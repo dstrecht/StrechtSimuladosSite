@@ -226,7 +226,7 @@ O que é: Transmitir a compreensão dos dados à liderança (Tarefa 9)?Identific
 ⚠ Pegadinha: Trabalhar em notebook pessoal ou ambiente criado fora da segurança porque é só uma amostra.Como não cair?,"Mesmo amostra de dados de clientes exige ambiente aprovado, seguro e centralizado."
 ⚠ Pegadinha: Informar a liderança só depois de resolver o problema de preparação dos dados.Como não cair?,Atualizações regulares sobre progresso e desafios desde já dão à liderança a chance de agir.
 ⚠ Pegadinha: Enviar à diretoria o relatório técnico completo ou listar os registros com problema.Como não cair?,"Resumo executivo com conclusão, impacto, recomendação e decisão pedida; detalhe no anexo."
-"⚠ Pegadinha: Confiar que o data warehouse, por ser a fonte oficial, contém tudo de que o caso de uso precisa.Como não cair?","Mapeie as bases internas e o DW com as áreas antes da extração, catalogando o conteúdo de cada uma."
+"⚠ Pegadinha: Confiar que o data warehouse, por ser a fonte, contém tudo de que o caso de uso precisa.Como não cair?","Mapeie as bases internas e o DW com as áreas antes da extração, catalogando o conteúdo de cada uma."
 ⚠ Pegadinha: Anonimizar os dados dispensa verificar as normas aplicáveis.Como não cair?,"Anonimizar pode ajudar, mas a conformidade com LGPD, políticas e normas de cada país se confirma com DPO e jurídico."
 "Se o enunciado trouxer: Decisão horária, por talhão, por etapaPense em…",Granularidade e periodicidade dos dados compatíveis com a decisão
 Se o enunciado trouxer: Dado comparado com fonte de referência está erradoPense em…,Precisão
